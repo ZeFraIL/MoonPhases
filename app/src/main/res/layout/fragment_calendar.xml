@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/space_blue"
+    android:padding="8dp">
+
+    <ImageButton
+        android:id="@+id/btnPrevMonth"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@android:drawable/ic_media_previous"
+        android:contentDescription="Previous month"
+        app:layout_constraintBottom_toBottomOf="@+id/tvMonthYear"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tvMonthYear"
+        app:tint="@color/moon_white" />
+
+    <TextView
+        android:id="@+id/tvMonthYear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textColor="@color/moon_white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Июль 2026" />
+
+    <ImageButton
+        android:id="@+id/btnNextMonth"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@android:drawable/ic_media_next"
+        android:contentDescription="Next month"
+        app:layout_constraintBottom_toBottomOf="@+id/tvMonthYear"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tvMonthYear"
+        app:tint="@color/moon_white" />
+
+    <LinearLayout
+        android:id="@+id/llWeekHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@+id/tvMonthYear">
+
+        <TextView style="@style/CalendarWeekDay" android:text="@string/wd_mon" />
+        <TextView style="@style/CalendarWeekDay" android:text="@string/wd_tue" />
+        <TextView style="@style/CalendarWeekDay" android:text="@string/wd_wed" />
+        <TextView style="@style/CalendarWeekDay" android:text="@string/wd_thu" />
+        <TextView style="@style/CalendarWeekDay" android:text="@string/wd_fri" />
+        <TextView style="@style/CalendarWeekDay" android:text="@string/wd_sat" />
+        <TextView style="@style/CalendarWeekDay" android:text="@string/wd_sun" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvCalendar"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/llWeekHeader" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">MoonPhases</string>
+    <string name="nav_today">Сегодня</string>
+    <string name="nav_calendar">Календарь</string>
+    <string name="nav_notes">Дневник</string>
+    <string name="wd_mon">Пн</string>
+    <string name="wd_tue">Вт</string>
+    <string name="wd_wed">Ср</string>
+    <string name="wd_thu">Чт</string>
+    <string name="wd_fri">Пт</string>
+    <string name="wd_sat">Сб</string>
+    <string name="wd_sun">Вс</string>
+    <string name="notes_empty">Заметок пока нет</string>
+    <string name="delete_note_desc">Удалить заметку</string>
+    <string name="add_note">Добавить заметку</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="note_hint">Ваши наблюдения...</string>
+    <string name="menu_exit">Выход</string>
+    <string name="exit_confirm_title">Выход из приложения</string>
+    <string name="exit_confirm_msg">Вы действительно хотите выйти?</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+</resources>
